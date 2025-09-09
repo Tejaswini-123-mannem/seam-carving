@@ -1,0 +1,25 @@
+Seam craving:
+
+Key Features:
+
+1.Computes energy of each pixel using gradient differences.
+2.Uses dynamic programming to find the minimum energy seam.
+3.Supports both vertical and horizontal seam removal.
+4.Preserves important regions while resizing images.
+
+How It Works:
+
+1.Calculate pixel energy map.
+2.Use DP to find the lowest-energy vertical/horizontal seam.
+3.emove the seam and repeat until the image reaches target dimensions.
+
+Usage:
+
+1.Compile and run the program.[g++ 2025201002_A1_Q1.cpp and run:./a.out]
+2.Provide input image path and target dimensions.
+3.The program will progressively display seam removal and show the final resized image.
+
+Dependencies:
+
+OpenCV (C++ library)
+C++11 or higher
